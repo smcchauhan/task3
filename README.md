@@ -1,2 +1,2 @@
 # task2
-download a MySql and setup also create a DataBase or sales Table and Write a 15 Queries using a SELECT, OREDER,WHERE ,LIKE ,BETWEEN .
+CREATE A PIVOT TABLE USING A CLEANING DATA   .CREATE  4 TYPES OF BAR LIKE LINE,BAR,PIE,COMBO  AND ADD A ALL CHART SCREENSHOT IN REPO.
